@@ -4,25 +4,25 @@
 <title>BEATSHAPE · Make your music move</title>
 <meta name="description" content="Turn any track into a beat-synced video for Reels, TikTok, Shorts and YouTube. Finds your kick, snare, hats and bass and animates to them.">
 <meta name="theme-color" content="#150a33">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: producer tool with club swagger. LOOK: matches Vice Mob Scene: Changa One headlines (white + gradient colour, dark outline), Manrope body, deep purple, a colour per section, hard-shadow buttons. LAYOUT: preview left, controls right; stacks on phones. */
+/* VOICE: producer tool with club swagger. LOOK: matches Vice Mob Scene: Lilita One headlines (white + gradient colour, dark outline), Fredoka body, deep purple, a colour per section, hard-shadow buttons. LAYOUT: preview left, controls right; stacks on phones. */
 :root{color-scheme:dark;--bg:#150a33;--card:#1d1145;--card2:#2c1869;--line:#4a2f8f;--mute:#c3b4ee;--ink:#ffffff;--ink2:#12072b;--pink:#ff4d9d;--pink2:#ff9bd0;--teal:#35d9f5;--teal2:#9af1ff;--gold:#ffcf3f;--gold2:#fff0a8;--org:#ff9340;--org2:#ffc79a;--vio:#9a6bff;--vio2:#cdb8ff;--grn:#8dff7a;--grn2:#d2ffc8;--acc:var(--pink);--acc2:var(--pink2);font-synthesis:none}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 html{background:#120830}
-body{background:radial-gradient(700px 480px at 100% 0%,rgba(255,77,157,.30),transparent 70%),radial-gradient(700px 560px at 0% 100%,rgba(53,217,245,.18),transparent 70%),linear-gradient(180deg,#2b1069 0px,#190b3f 900px,#120830 1600px);color:var(--ink);font:15px/1.5 Manrope,system-ui,sans-serif;min-height:100vh;overflow-x:clip}
+body{background:radial-gradient(700px 480px at 100% 0%,rgba(255,77,157,.30),transparent 70%),radial-gradient(700px 560px at 0% 100%,rgba(53,217,245,.18),transparent 70%),linear-gradient(180deg,#2b1069 0px,#190b3f 900px,#120830 1600px);color:var(--ink);font:15px/1.5 Fredoka,system-ui,sans-serif;min-height:100vh;overflow-x:clip}
 button,input,select{font:inherit;color:inherit}
-.D,h1,h2,.logo,.pill,.mini,.go,.ghost,.drop,.tpl b,.sw span,.slider span:first-child,#clock,.stat b,.toast,a.pro b{font-family:"Changa One",Manrope,sans-serif;font-weight:400;font-style:normal}
+.D,h1,h2,.logo,.pill,.mini,.go,.ghost,.drop,.tpl b,.sw span,.slider span:first-child,#clock,.stat b,.toast,a.pro b{font-family:"Lilita One",Fredoka,sans-serif;font-weight:400;font-style:normal}
 .ol{color:#fff;-webkit-text-stroke:5px var(--ink2);paint-order:stroke fill;text-shadow:0 3px 0 var(--ink2)}
 .gr{background:linear-gradient(180deg,var(--acc2),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(2px 0 0 var(--ink2)) drop-shadow(-2px 0 0 var(--ink2)) drop-shadow(0 -2px 0 var(--ink2)) drop-shadow(0 4px 0 var(--ink2))}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(14px,env(safe-area-inset-top)) clamp(14px,3vw,32px) 12px;max-width:1320px;margin:0 auto}
 .logo{display:flex;flex-direction:column;font-size:30px;line-height:.82;letter-spacing:.005em;text-transform:lowercase}
 .logo .gr{--acc:var(--pink);--acc2:var(--pink2)}
 .hud{display:flex;align-items:center;gap:8px}
-.chipP{display:flex;flex-direction:column;line-height:1;padding:5px 12px 6px;border-radius:14px;border:2px solid #a8811a;background:rgba(18,7,43,.7);color:var(--gold);font:400 15px "Changa One",sans-serif}
-.chipP::before{content:"BY";font:800 8px Manrope,sans-serif;letter-spacing:.14em;color:#e9d9a0;margin-bottom:3px}
-.proBtn{display:inline-block;text-decoration:none;font:400 15px "Changa One",sans-serif;padding:9px 16px 8px;border-radius:14px;background:linear-gradient(180deg,#ffb36b,#ff7a3d);color:#2a0d05;border:2px solid #2a0d05;box-shadow:0 3px 0 #2a0d05}
+.chipP{display:flex;flex-direction:column;line-height:1;padding:5px 12px 6px;border-radius:14px;border:2px solid #a8811a;background:rgba(18,7,43,.7);color:var(--gold);font:400 15px "Lilita One",sans-serif}
+.chipP::before{content:"BY";font:700 8px Fredoka,sans-serif;letter-spacing:.14em;color:#e9d9a0;margin-bottom:3px}
+.proBtn{display:inline-block;text-decoration:none;font:400 15px "Lilita One",sans-serif;padding:9px 16px 8px;border-radius:14px;background:linear-gradient(180deg,#ffb36b,#ff7a3d);color:#2a0d05;border:2px solid #2a0d05;box-shadow:0 3px 0 #2a0d05}
 body.pro .proBtn{display:none}
 main{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:clamp(14px,2.4vw,28px);padding:0 clamp(14px,3vw,32px) max(28px,env(safe-area-inset-bottom));max-width:1320px;margin:0 auto}
 @media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
@@ -31,7 +31,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:clamp(14px,2.4vw
 #cv{display:block;border-radius:16px;box-shadow:0 0 0 3px var(--ink2),0 26px 70px -24px rgba(255,77,157,.6)}
 #empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px;border-radius:23px;background:radial-gradient(560px 380px at 50% 35%,rgba(154,107,255,.28),transparent 70%),linear-gradient(180deg,#24105a,#150a33)}
 body.loaded #empty{display:none}
-.kick{font:800 11px Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.kick{font:700 11px Fredoka,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
 #empty h1{margin:0;font-size:clamp(44px,6.4vw,76px);line-height:.9;letter-spacing:0;text-wrap:balance}
 #empty h1 .gr{display:block;--acc:var(--org);--acc2:var(--org2)}
 #empty p{margin:0;color:#e3d9ff;max-width:50ch;font-size:15.5px}
@@ -49,7 +49,7 @@ body.drag #stage{outline:3px dashed var(--teal);outline-offset:4px}
 #clock{font-size:17px;color:var(--gold);min-width:110px;text-align:right}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .stat{border:2px solid var(--c);border-radius:16px;padding:7px 10px 8px;text-align:center;background:rgba(18,7,43,.55)}
-.stat small{display:block;font:800 9px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.stat small{display:block;font:700 9px Fredoka,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
 .stat b{display:block;font-size:22px;line-height:1.05;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #trackName{font-weight:700;color:#e3d9ff;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 aside{display:flex;flex-direction:column;gap:14px}
@@ -57,7 +57,7 @@ aside{display:flex;flex-direction:column;gap:14px}
 .card h2{margin:0 0 10px;font-size:26px;line-height:.95;letter-spacing:0}
 .card h2 .gr{--acc:var(--c);--acc2:var(--c2)}
 .c-pink{--c:var(--pink);--c2:var(--pink2)}.c-teal{--c:var(--teal);--c2:var(--teal2)}.c-gold{--c:var(--gold);--c2:var(--gold2)}.c-org{--c:var(--org);--c2:var(--org2)}.c-vio{--c:var(--vio);--c2:var(--vio2)}.c-grn{--c:var(--grn);--c2:var(--grn2)}
-.sub{font:800 10px Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--c);margin:14px 0 8px}
+.sub{font:700 10px Fredoka,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--c);margin:14px 0 8px}
 .tpls{display:grid;gap:8px}
 .tpl{all:unset;cursor:pointer;display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:12px;row-gap:1px;align-items:center;padding:10px 12px;border-radius:16px;border:2px solid color-mix(in srgb,var(--tc) 45%,#2c1869);background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 16%,#24135a),#1d1145 75%)}
 .tpl::before{content:"";grid-row:1/3;align-self:center;width:44px;height:44px;border-radius:12px;border:2px solid var(--tc);background:radial-gradient(circle at 50% 50%,var(--tc) 0 18%,transparent 20% 34%,var(--tc) 36% 42%,transparent 44%),#12072b}
@@ -80,7 +80,7 @@ input[type=range]{accent-color:var(--c,var(--pink));width:100%}
 .slider{display:grid;grid-template-columns:62px minmax(0,1fr) 50px;align-items:center;gap:10px;margin-top:8px}
 .slider span:first-child{text-align:center;font-size:14px;padding:5px 0 4px;border-radius:11px;color:var(--ink2);background:var(--k);border:2px solid var(--ink2);box-shadow:0 3px 0 var(--ink2)}
 .slider input{accent-color:var(--k)}
-.slider span:last-child{text-align:right;font:800 13px Manrope,sans-serif;color:#fff}
+.slider span:last-child{text-align:right;font:700 13px Fredoka,sans-serif;color:#fff}
 .mini{all:unset;cursor:pointer;padding:7px 12px 6px;border-radius:12px;border:2px solid var(--c,var(--teal));background:rgba(18,7,43,.55);font-size:14px;color:var(--c,var(--teal))}
 .chk{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;font-weight:700}
 .chk input{width:18px;height:18px;accent-color:var(--c,var(--pink))}
@@ -96,12 +96,12 @@ body.exporting #expBox{display:block}
 #expNote{font-size:12.5px;color:var(--mute);margin-top:10px}
 a.pro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;text-decoration:none;margin-top:12px;border-radius:18px;padding:12px 12px 12px 14px;border:2px solid var(--pink);background:linear-gradient(135deg,rgba(255,77,157,.28),rgba(154,107,255,.22));color:#fff;font-size:13px;font-weight:700;line-height:1.3}
 a.pro b{font-size:20px;color:var(--ink2);background:linear-gradient(180deg,#ffe58a,#ffbf2e);padding:7px 10px 5px;border-radius:14px;box-shadow:0 3px 0 #7a5606;text-align:center}
-a.pro em{display:block;font:400 19px/1 "Changa One",sans-serif;font-style:normal;margin-bottom:3px}
+a.pro em{display:block;font:400 19px/1 "Lilita One",sans-serif;font-style:normal;margin-bottom:3px}
 .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:linear-gradient(180deg,var(--teal2),var(--teal));color:var(--ink2);border:2px solid var(--ink2);box-shadow:0 4px 0 var(--ink2);padding:11px 18px 9px;border-radius:16px;font-size:16px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:92vw;text-align:center;z-index:9}
 .toast.show{opacity:1}
 body:not(.loaded) aside .needs{opacity:.45;pointer-events:none}
 #licBox{display:none;margin-top:12px}body.desktop #licBox{display:block}body.pro #proLink{display:none}
-.pill,.mini,.go,.ghost,.drop,.tpl b,.sw span{font-family:"Changa One",Manrope,sans-serif;font-weight:400}
+.pill,.mini,.go,.ghost,.drop,.tpl b,.sw span{font-family:"Lilita One",Fredoka,sans-serif;font-weight:400}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <header>
@@ -457,7 +457,7 @@ function bgFill(ctx, W, H, P, F, glowCol) {
 function hexA(hex, a) { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16 & 255},${n >> 8 & 255},${n & 255},${clamp(a, 0, 1).toFixed(3)})`; }
 function glow(ctx, col, blur) { ctx.shadowColor = col; ctx.shadowBlur = blur; }
 function noGlow(ctx) { ctx.shadowBlur = 0; }
-const FONT_D = '"Changa One", "Arial Black", sans-serif', FONT_B = 'Manrope, "Helvetica Neue", Arial, sans-serif';
+const FONT_D = '"Lilita One", "Arial Black", sans-serif', FONT_B = 'Fredoka, "Helvetica Neue", Arial, sans-serif';
 
 function textBlock(ctx, W, H, P, F, opts = {}) {
   const u = Math.min(W, H) / 1080;
