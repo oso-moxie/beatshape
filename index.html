@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BEATSHAPE: beat-synced music videos</title>
+<meta name="description" content="Turn any track into a beat-synced video for Reels, TikTok and Shorts. Free in your browser, or download BEATSHAPE for Mac, Windows and Linux.">
+<meta property="og:title" content="BEATSHAPE: make your music move">
+<meta property="og:description" content="Drop a track, get a beat-synced video for Reels, TikTok and Shorts. Free in your browser.">
+<meta property="og:image" content="https://oso-moxie.github.io/beatshape/cover.png">
+<meta name="theme-color" content="#150a33">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Changa+One&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: producer-to-producer, confident. LOOK: Vice Mob Scene: Changa One two-tone headlines with dark outline, Manrope body, deep purple, a colour per card, hard-shadow buttons. */
+:root{color-scheme:dark;--ink2:#12072b;--line:#4a2f8f;--mute:#c3b4ee;--pink:#ff4d9d;--pink2:#ff9bd0;--teal:#35d9f5;--teal2:#9af1ff;--gold:#ffcf3f;--gold2:#fff0a8;--org:#ff9340;--org2:#ffc79a;--vio:#9a6bff;--vio2:#cdb8ff;--grn:#8dff7a;--grn2:#d2ffc8}
+*{box-sizing:border-box;min-width:0}
+html{background:#120830}
+body{margin:0;color:#fff;font:16px/1.55 Manrope,system-ui,sans-serif;background:radial-gradient(800px 520px at 100% 0%,rgba(255,77,157,.30),transparent 70%),radial-gradient(800px 620px at 0% 60%,rgba(53,217,245,.16),transparent 70%),linear-gradient(180deg,#2b1069 0px,#190b3f 900px,#120830 1800px);overflow-x:clip}
+a{color:inherit}
+.D,h1,h2,h3,.btn,.logo,.price{font-family:"Changa One",Manrope,sans-serif;font-weight:400}
+.ol{color:#fff;-webkit-text-stroke:6px var(--ink2);paint-order:stroke fill;text-shadow:0 4px 0 var(--ink2)}
+.gr{--a:var(--pink);--b:var(--pink2);background:linear-gradient(180deg,var(--b),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(2px 0 0 var(--ink2)) drop-shadow(-2px 0 0 var(--ink2)) drop-shadow(0 -2px 0 var(--ink2)) drop-shadow(0 4px 0 var(--ink2))}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(16px,env(safe-area-inset-top)) 0 10px}
+.logo{display:flex;flex-direction:column;font-size:34px;line-height:.8;text-transform:lowercase;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-size:20px;padding:14px 24px 12px;border-radius:18px;border:2px solid var(--ink2);box-shadow:0 4px 0 var(--ink2);color:var(--ink2);background:linear-gradient(180deg,var(--teal2),var(--teal));text-align:center;line-height:1.1}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 var(--ink2)}
+.btn.org{background:linear-gradient(180deg,#ffb36b,#ff7a3d);color:#2a0d05;border-color:#2a0d05;box-shadow:0 4px 0 #2a0d05}
+.btn.sm{font-size:16px;padding:9px 16px 8px;border-radius:14px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(24px,5vw,64px) 0 clamp(28px,5vw,56px)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.kick{font:800 12px Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+h1{margin:12px 0 14px;font-size:clamp(52px,8vw,100px);line-height:.86;letter-spacing:0}
+h1 .gr{display:block;--a:var(--org);--b:var(--org2)}
+.lead{font-size:18px;color:#e3d9ff;max-width:44ch;margin:0 0 22px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.note{font-size:13.5px;color:var(--mute);margin-top:12px}
+.phones{position:relative;height:clamp(420px,52vw,560px)}
+.ph{position:absolute;width:44%;aspect-ratio:9/16;border-radius:24px;overflow:hidden;border:3px solid var(--ink2);box-shadow:0 0 0 2px var(--c),0 24px 60px -18px var(--c)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.a{left:2%;top:9%;transform:rotate(-7deg);--c:var(--teal)}
+.ph.b{left:28%;top:0;z-index:2;--c:var(--pink)}
+.ph.c{right:2%;top:9%;transform:rotate(7deg);--c:var(--gold)}
+section{padding:clamp(28px,5vw,56px) 0}
+h2{font-size:clamp(38px,5vw,56px);line-height:.92;margin:0 0 8px}
+h2 .gr{--a:var(--c);--b:var(--c2)}
+.sub{color:#d9cdfa;margin:0 0 22px;max-width:60ch}
+.c-pink{--c:var(--pink);--c2:var(--pink2)}.c-teal{--c:var(--teal);--c2:var(--teal2)}.c-gold{--c:var(--gold);--c2:var(--gold2)}.c-org{--c:var(--org);--c2:var(--org2)}.c-vio{--c:var(--vio);--c2:var(--vio2)}.c-grn{--c:var(--grn);--c2:var(--grn2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.card{border:2px solid var(--c);border-radius:22px;padding:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 16%,#24135a),#1d1145 75%);box-shadow:0 4px 0 rgba(10,4,26,.55)}
+.card h3{margin:0 0 4px;font-size:25px;line-height:1;color:#fff}
+.card p{margin:0 0 14px;color:#d0c3f5;font-size:14.5px}
+.card .os{font:800 10px Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--c)}
+.card.rec{box-shadow:0 0 0 3px var(--ink2),0 0 30px -6px var(--c)}
+.card.rec .os::after{content:"  ·  YOUR COMPUTER";color:#fff}
+.dl{display:flex;flex-direction:column;gap:8px}
+.dl a{display:flex;justify-content:space-between;align-items:center;gap:10px;text-decoration:none;font:400 18px "Changa One",sans-serif;padding:11px 14px 9px;border-radius:14px;color:var(--ink2);background:linear-gradient(180deg,var(--c2),var(--c));border:2px solid var(--ink2);box-shadow:0 3px 0 var(--ink2)}
+.dl a small{font:800 11px Manrope,sans-serif;letter-spacing:.06em}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.step{counter-increment:s;position:relative;padding:18px 18px 18px 74px;border-radius:22px;border:2px solid var(--line);background:linear-gradient(180deg,#2c1869,#1d1145)}
+.step::before{content:counter(s);position:absolute;left:16px;top:16px;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:400 26px "Changa One",sans-serif;color:var(--ink2);background:var(--k);border:2px solid var(--ink2);box-shadow:0 3px 0 var(--ink2)}
+.step b{display:block;font:400 21px/1.05 "Changa One",sans-serif;margin-bottom:4px}
+.step span{color:#d0c3f5;font-size:14.5px}
+.pro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;border:2px solid var(--pink);border-radius:26px;padding:clamp(18px,3vw,30px);background:linear-gradient(135deg,rgba(255,77,157,.28),rgba(154,107,255,.22))}
+@media(max-width:700px){.pro{grid-template-columns:minmax(0,1fr)}}
+.pro ul{margin:10px 0 0;padding-left:20px;color:#efe8ff}
+.pro li{margin:3px 0}
+.price{display:inline-block;font-size:40px;line-height:1;color:var(--ink2);background:linear-gradient(180deg,#ffe58a,#ffbf2e);padding:12px 18px 8px;border-radius:18px;box-shadow:0 4px 0 #7a5606;margin-bottom:12px}
+.side{text-align:center}
+footer{padding:36px 0 max(36px,env(safe-area-inset-bottom));color:var(--mute);font-size:13.5px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;border-top:2px solid var(--line);margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="./" aria-label="BEATSHAPE home"><span class="ol">beat</span><span class="gr">shape</span></a>
+    <a class="btn org sm" href="https://osomoxie.gumroad.com/l/beatshape">Go Pro · $19.99</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="kick">Beat-synced video maker</div>
+      <h1><span class="ol">Make your music</span> <span class="gr">move</span></h1>
+      <p class="lead">Drop in a WAV or MP3. BEATSHAPE finds your tempo and every hit, jumps to the drop, and builds a video that moves with your track. Ready for Reels, TikTok, Shorts and YouTube.</p>
+      <div class="ctas">
+        <a class="btn" href="app.html">Try it free in your browser</a>
+        <a class="btn org" id="primaryDl" href="#download">Download the app</a>
+      </div>
+      <div class="note">Free to use with a small watermark. Pro removes it.</div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="ph a"><img src="shot-bars.jpg" alt=""></div>
+      <div class="ph b"><img src="shot-rings.jpg" alt=""></div>
+      <div class="ph c"><img src="shot-outrun.jpg" alt=""></div>
+    </div>
+  </div>
+
+  <section id="download">
+    <h2 class="c-teal"><span class="ol">Get the</span> <span class="gr">app</span></h2>
+    <p class="sub">Free download for every computer. Enter your Pro licence key inside the app to remove the watermark.</p>
+    <div class="grid">
+      <div class="card c-pink" data-os="mac">
+        <div class="os">Mac</div><h3>macOS</h3>
+        <p>Signed and notarized by Apple. Not sure which Mac you have? Apple menu → About This Mac: "Apple M…" means Apple Silicon.</p>
+        <div class="dl">
+          <a href="https://github.com/oso-moxie/beatshape/releases/latest/download/BEATSHAPE-mac-arm64.dmg">Apple Silicon <small>M1–M4 · .dmg</small></a>
+          <a href="https://github.com/oso-moxie/beatshape/releases/latest/download/BEATSHAPE-mac-x64.dmg">Intel Mac <small>.dmg</small></a>
+        </div>
+      </div>
+      <div class="card c-gold" data-os="win">
+        <div class="os">Windows</div><h3>Windows 10 &amp; 11</h3>
+        <p>The installer adds BEATSHAPE to your Start menu. The portable version runs without installing.</p>
+        <div class="dl">
+          <a href="https://github.com/oso-moxie/beatshape/releases/latest/download/BEATSHAPE-windows-setup.exe">Installer <small>.exe</small></a>
+          <a href="https://github.com/oso-moxie/beatshape/releases/latest/download/BEATSHAPE-windows-portable.exe">Portable <small>.exe</small></a>
+        </div>
+      </div>
+      <div class="card c-grn" data-os="linux">
+        <div class="os">Linux</div><h3>Linux</h3>
+        <p>One file, no install. Make it executable, then double-click it.</p>
+        <div class="dl">
+          <a href="https://github.com/oso-moxie/beatshape/releases/latest/download/BEATSHAPE-linux-x86_64.AppImage">AppImage <small>x86-64</small></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="c-gold"><span class="ol">Three steps,</span> <span class="gr">no editing</span></h2>
+    <p class="sub">No timeline, no keyframes. The beat does the work.</p>
+    <div class="steps">
+      <div class="step" style="--k:var(--pink)"><b>Drop your track</b><span>WAV or MP3. BEATSHAPE finds the BPM and every hit in the lows, mids, highs and sub.</span></div>
+      <div class="step" style="--k:var(--teal)"><b>Pick a style</b><span>Groove Rings, Neon Bars, Photo Pulse, Halo Scope or Outrun, in 9:16, 1:1, 4:5 or 16:9.</span></div>
+      <div class="step" style="--k:var(--gold)"><b>Export the MP4</b><span>Up to 4K at 60 fps, faster than real time, straight from the drop.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="pro">
+      <div>
+        <h2 class="c-pink" style="margin:0"><span class="ol">Go</span> <span class="gr">Pro</span></h2>
+        <ul>
+          <li>No watermark on any video</li>
+          <li>The desktop app for Mac, Windows and Linux</li>
+          <li>All five styles, every format, up to 4K</li>
+          <li>One-time purchase, no subscription</li>
+        </ul>
+      </div>
+      <div class="side">
+        <div class="price">$19.99</div><br>
+        <a class="btn org" href="https://osomoxie.gumroad.com/l/beatshape">Get your licence key</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>BEATSHAPE by Oso Moxie</span>
+    <span><a href="app.html">Free web version</a> · <a href="https://github.com/oso-moxie/beatshape/releases">All releases</a> · <a href="https://osomoxie.gumroad.com/l/beatshape">Pro</a></span>
+  </footer>
+</div>
+<script>
+(function () {
+  var ua = navigator.userAgent, os = /Mac/i.test(ua) && !/iPhone|iPad/.test(ua) ? 'mac' : /Win/i.test(ua) ? 'win' : /Linux/i.test(ua) && !/Android/i.test(ua) ? 'linux' : null;
+  if (!os) return;
+  var card = document.querySelector('[data-os="' + os + '"]'); if (!card) return;
+  card.classList.add('rec'); card.parentNode.insertBefore(card, card.parentNode.firstChild);
+  var first = card.querySelector('.dl a'), btn = document.getElementById('primaryDl');
+  btn.href = first.href; btn.textContent = os === 'mac' ? 'Download for Mac' : os === 'win' ? 'Download for Windows' : 'Download for Linux';
+})();
+</script>
+</body>
+</html>
